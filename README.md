@@ -110,3 +110,5 @@ python -m pytest -q
 Validation checks source-review receipts, question/section/figure links, one canonical asset definition, metadata counts, image hashes and dimensions, encoding, and release fingerprints. Automated checks do not prove complete textbook fidelity by themselves; source review is recorded separately before a chapter is promoted.
 
 The Chapter 1 source notes document the printed `DLS` typo in Q1-15 and the protocol-layering question Q1-16 that belongs to Chapter 2 section 2.1.2. Q1-16 remains source-faithful and links explicitly to that Chapter 2 section.
+
+Link : xxx
